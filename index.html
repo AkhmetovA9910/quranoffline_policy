@@ -10,83 +10,249 @@
     h1 { font-size: 1.6rem; }
     h2 { font-size: 1.2rem; margin-top: 2rem; }
     .muted { color: #666; font-size: 0.9rem; }
+    .langs { font-size: 0.95rem; }
     hr { border: none; border-top: 1px solid #ddd; margin: 3rem 0; }
     code { background: #f2f2f5; padding: 1px 5px; border-radius: 4px; }
+    li { margin: 0.25rem 0; }
   </style>
 </head>
 <body>
 
+<p class="langs"><a href="#en">English</a> · <a href="#ru">Русский</a></p>
+
+<section id="en" lang="en">
+
 <h1>Privacy Policy — QuranOffline</h1>
-<p class="muted">Application: <code>com.ahlhadith.quranoffline</code> · Last updated: 9 June 2026</p>
+<p class="muted">Application: <code>com.ahlhadith.quranoffline</code> · Last updated: 14 November 2026</p>
 
-<p>QuranOffline ("the App") is an offline Quran reader. We respect your privacy.
-This policy explains what data the App handles.</p>
+<p>QuranOffline ("the App") is a Quran reader that works without an internet connection.
+We respect your privacy. This policy explains what data the App handles, why, and what
+choices you have.</p>
 
-<h2>Data we collect</h2>
-<p><strong>The App does not collect, store, or transmit any personal data.</strong>
-There are no user accounts, no analytics, no advertising, and no tracking.</p>
+<h2>In short</h2>
+<ul>
+  <li>You can use the App without an account. Then your bookmarks, notes and hifz progress stay
+    on your device only.</li>
+  <li>If you choose to sign in with Google or Apple, your account details and the data you sync
+    are stored in Google Firebase, so that they're the same on all your devices.</li>
+  <li>When the App crashes or an error occurs, it sends a technical report so we can fix it.
+    The report doesn't contain your account or your notes.</li>
+  <li>No advertising, no tracking, and we never sell your data.</li>
+</ul>
 
 <h2>Data stored on your device</h2>
-<p>All content (the Quran text, bookmarks, reading progress, and memorization /
-hifz progress) is stored locally on your device only. This data never leaves
-your device and is not accessible to us or any third party. Removing the App
-deletes this data.</p>
+<p>Your bookmarks and their groups, notes, "last read" marks, your place in the mushaf, hifz
+(memorization) progress, settings, and the mushaf editions you download are stored on your
+device. If you have Android backup turned on, Android may back up the App's data to your
+Google account, as it does for other apps; this is managed by Android and Google under your
+device's settings. Uninstalling the App or clearing its data removes this data from the
+device.</p>
+
+<h2>Optional account and sync</h2>
+<p>Signing in is optional. It lets you keep your data in sync across your devices.</p>
+<ul>
+  <li><strong>Sign-in.</strong> You sign in with Google or Apple through Firebase Authentication,
+    a service of Google LLC. We receive your email address (with Apple's "Hide My Email", an
+    Apple relay address instead), your name and, from Google, a link to your profile photo, as
+    Google or Apple provide them, a unique account identifier, and which sign-in methods your
+    account uses.</li>
+  <li><strong>Synced data.</strong> Your bookmarks and their groups (with their names and
+    notes), "last read" marks and your place in the mushaf, hifz progress (the status of each
+    ayah and when it was set), and these settings: theme, selected translations and tafsirs,
+    Quran font, reciter, playback mode and speed, hiding explanations, and the interface
+    language if you chose it yourself.</li>
+  <li><strong>Why.</strong> Only to let you sign in and to keep this data the same on your
+    devices. We don't use it for advertising or profiling.</li>
+  <li><strong>Where.</strong> Synced data is stored in Google Cloud Firestore in the
+    europe-west3 region (Frankfurt, Germany); account details are stored by Firebase
+    Authentication on Google's servers.</li>
+  <li><strong>How long.</strong> Until you delete your account. Signing out keeps the data both
+    in your account and on the device.</li>
+</ul>
+
+<h2>Crash and error reports</h2>
+<p>The App uses Firebase Crashlytics, a service of Google LLC. When the App crashes, or when
+signing in or syncing fails, it sends a report with the technical details of the error, your
+device model, Android version, the App's version, and a random installation identifier that
+Crashlytics creates. Reports don't include your account identifier, your email, or your
+bookmarks and notes. A report is sent once the device is online, possibly on a later launch.
+We use reports only to find and fix errors. Crashlytics keeps them for 90 days.</p>
+<p>When an error is shown to you, it comes with a short error code. You can send us this code
+if you write to us about the problem.</p>
+
+<h2>Recitations, downloads and updates</h2>
+<p>Recitations are played from the servers that host them: <code>audio-cdn.tarteel.ai</code>,
+<code>everyayah.com</code>, <code>cdn.mp3quran.net</code>, <code>mirrors.quranicaudio.com</code>
+and <code>github.com</code>. Additional mushaf editions are downloaded from
+<code>github.com</code>. As with any request on the internet, these servers receive your IP
+address and the file asked for; the App sends them no personal data. The App also asks
+Google Play whether an update is available.</p>
+
+<h2>Links to other websites</h2>
+<p>Some features open other websites or apps — a dictionary (<code>arabus.ru</code>), the
+QUL resources (<code>qul.tarteel.ai</code>), our Telegram channel and the App's page on Google
+Play. Their own privacy policies apply there.</p>
+
+<h2>Sharing your data</h2>
+<p>We don't sell your data and don't share it with anyone for advertising. It is processed
+only by the providers that run the services described above: Google (Firebase Authentication,
+Cloud Firestore, Crashlytics) and, if you sign in with Apple, Apple. All data is sent over
+encrypted connections.</p>
+
+<h2 id="delete-account">Deleting your account and data</h2>
+<ul>
+  <li><strong>In the App:</strong> open Settings → Account and sync → Delete account, and
+    confirm by signing in once more. This deletes your account and all of its data on our
+    servers. If you signed in with Apple, the App's access to your Apple ID is revoked too.
+    The data on your device stays; to remove it, uninstall the App or clear its data.</li>
+  <li><strong>Without the App:</strong> write to
+    <a href="mailto:sup.ahlhadith26@outlook.com?subject=Delete%20account">sup.ahlhadith26@outlook.com</a>
+    with the subject "Delete account", from the email address of your account or naming it.
+    We will delete the account and all of its data within 30 days and let you know.</li>
+  <li>Crash reports aren't linked to your account; they are deleted automatically after
+    90 days.</li>
+</ul>
+<p>You can also write to us to ask what data your account holds.</p>
 
 <h2>Permissions</h2>
-<p>The App may request the <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>
-permissions. These are not used to collect or send personal information.</p>
-
-<h2>Third-party services</h2>
-<p>The App does not integrate any third-party analytics, advertising, or data
-collection services.</p>
+<p>The App requests internet access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)
+to sign in, sync, play recitations and download mushaf editions, and vibration
+(<code>VIBRATE</code>) for the dhikr counter. The Google components used for sign-in also
+declare permissions such as the biometric prompt of the device's sign-in dialog; the App
+doesn't use any permission to collect data.</p>
 
 <h2>Children's privacy</h2>
-<p>The App does not knowingly collect any data from anyone, including children.</p>
+<p>The App can be used without an account. Signing in requires a Google or Apple account and
+is subject to their age requirements. We don't knowingly collect personal data from children
+under 13; if you believe a child has created an account, write to us and we will delete it.</p>
 
 <h2>Changes to this policy</h2>
-<p>If this policy changes, the updated version will be posted on this page with a
-new "Last updated" date.</p>
+<p>If this policy changes, the updated version will be posted on this page with a new
+"Last updated" date.</p>
 
 <h2>Contact</h2>
-<p>For questions about this privacy policy, contact:
+<p>For questions about this privacy policy or your data, contact:
 <a href="mailto:sup.ahlhadith26@outlook.com">sup.ahlhadith26@outlook.com</a></p>
+
+</section>
 
 <hr>
 
+<section id="ru" lang="ru">
+
 <h1>Политика конфиденциальности — QuranOffline</h1>
-<p class="muted">Приложение: <code>com.ahlhadith.quranoffline</code> · Обновлено: 9 июня 2026</p>
+<p class="muted">Приложение: <code>com.ahlhadith.quranoffline</code> · Обновлено: 14 ноября 2026</p>
 
-<p>QuranOffline («Приложение») — оффлайн-читалка Корана. Мы уважаем вашу
-конфиденциальность. Эта политика объясняет, какие данные обрабатывает Приложение.</p>
+<p>QuranOffline («Приложение») — читалка Корана, которая работает без интернета. Мы уважаем
+вашу конфиденциальность. Эта политика объясняет, какие данные обрабатывает Приложение, зачем
+и что вы можете с ними сделать.</p>
 
-<h2>Какие данные мы собираем</h2>
-<p><strong>Приложение не собирает, не хранит и не передаёт никаких персональных
-данных.</strong> Нет учётных записей, аналитики, рекламы и отслеживания.</p>
+<h2>Коротко</h2>
+<ul>
+  <li>Приложением можно пользоваться без аккаунта. Тогда закладки, заметки и прогресс хифза
+    хранятся только на вашем устройстве.</li>
+  <li>Если вы сами войдёте через Google или Apple, данные аккаунта и то, что синхронизируется,
+    хранятся в Google Firebase, чтобы они были одинаковыми на всех ваших устройствах.</li>
+  <li>Когда Приложение падает или происходит ошибка, оно отправляет технический отчёт, чтобы мы
+    могли её исправить. В отчёте нет ни вашего аккаунта, ни ваших заметок.</li>
+  <li>Нет рекламы и отслеживания, и мы никогда не продаём ваши данные.</li>
+</ul>
 
-<h2>Данные, хранящиеся на устройстве</h2>
-<p>Весь контент (текст Корана, закладки, прогресс чтения и прогресс заучивания /
-хифза) хранится только локально на вашем устройстве. Эти данные не покидают
-устройство и недоступны нам или третьим лицам. Удаление Приложения удаляет эти
-данные.</p>
+<h2>Данные на устройстве</h2>
+<p>Закладки и их группы, заметки, отметки «последнее прочитанное», место в мусхафе, прогресс
+хифза (заучивания), настройки и скачанные издания мусхафа хранятся на вашем устройстве. Если на
+телефоне включено резервное копирование Android, оно может сохранять данные Приложения в вашем
+Google-аккаунте, как и данные других приложений; этим управляют Android и Google по настройкам
+вашего устройства. Удаление Приложения или очистка его данных удаляет эти данные с
+устройства.</p>
+
+<h2>Необязательный аккаунт и синхронизация</h2>
+<p>Вход необязателен. Он нужен, чтобы данные были одинаковыми на всех ваших устройствах.</p>
+<ul>
+  <li><strong>Вход.</strong> Вы входите через Google или Apple с помощью Firebase
+    Authentication — сервиса Google LLC. Мы получаем ваш email (если в Apple выбрано «Скрыть
+    email» — адрес-пересыльщик Apple), имя и, от Google, ссылку на фото профиля — в том виде,
+    в каком их передают Google или Apple, — уникальный идентификатор аккаунта и способы
+    входа, привязанные к аккаунту.</li>
+  <li><strong>Что синхронизируется.</strong> Закладки и их группы (с названиями и заметками),
+    отметки «последнее прочитанное» и место в мусхафе, прогресс хифза (статус каждого аята и
+    время его установки) и настройки: тема, выбранные переводы и тафсиры, шрифт Корана, чтец,
+    режим и скорость воспроизведения, скрытие пояснений и язык интерфейса, если вы выбрали его
+    сами.</li>
+  <li><strong>Зачем.</strong> Только чтобы вы могли войти и чтобы эти данные были одинаковыми на
+    ваших устройствах. Мы не используем их для рекламы или составления профилей.</li>
+  <li><strong>Где.</strong> Синхронизируемые данные хранятся в Google Cloud Firestore в регионе
+    europe-west3 (Франкфурт, Германия); данные аккаунта — в Firebase Authentication на серверах
+    Google.</li>
+  <li><strong>Как долго.</strong> До удаления аккаунта. При выходе из аккаунта данные остаются и
+    в аккаунте, и на устройстве.</li>
+</ul>
+
+<h2>Отчёты о сбоях и ошибках</h2>
+<p>Приложение использует Firebase Crashlytics — сервис Google LLC. Когда Приложение падает или
+не удаётся вход или синхронизация, оно отправляет отчёт: технические подробности ошибки, модель
+устройства, версию Android, версию Приложения и случайный идентификатор установки, который
+создаёт Crashlytics. В отчёте нет идентификатора вашего аккаунта, email, закладок и заметок.
+Отчёт отправляется, когда появится интернет, — возможно, при одном из следующих запусков. Мы
+используем отчёты только чтобы находить и исправлять ошибки. Crashlytics хранит их 90 дней.</p>
+<p>Ошибка, которую Приложение вам показывает, сопровождается коротким кодом. Если пишете нам о
+проблеме, пришлите этот код.</p>
+
+<h2>Чтение Корана, загрузки и обновления</h2>
+<p>Чтение Корана воспроизводится с серверов, где хранятся записи:
+<code>audio-cdn.tarteel.ai</code>, <code>everyayah.com</code>, <code>cdn.mp3quran.net</code>,
+<code>mirrors.quranicaudio.com</code> и <code>github.com</code>. Дополнительные издания мусхафа
+скачиваются с <code>github.com</code>. Как и при любом запросе в интернете, эти серверы видят
+ваш IP-адрес и запрошенный файл; Приложение не передаёт им персональных данных. Также
+Приложение проверяет в Google Play, есть ли обновление.</p>
+
+<h2>Ссылки на другие сайты</h2>
+<p>Некоторые функции открывают другие сайты или приложения — словарь (<code>arabus.ru</code>),
+ресурсы QUL (<code>qul.tarteel.ai</code>), наш Telegram-канал и страницу Приложения в Google
+Play. На них действуют их собственные политики конфиденциальности.</p>
+
+<h2>Передача данных</h2>
+<p>Мы не продаём ваши данные и никому не передаём их для рекламы. Их обрабатывают только
+поставщики описанных выше сервисов: Google (Firebase Authentication, Cloud Firestore,
+Crashlytics) и, если вы входите через Apple, Apple. Все данные передаются по зашифрованным
+соединениям.</p>
+
+<h2 id="udalenie-akkaunta">Удаление аккаунта и данных</h2>
+<ul>
+  <li><strong>В Приложении:</strong> Настройки → Аккаунт и синхронизация → Удалить аккаунт,
+    затем подтвердите повторным входом. Аккаунт и все его данные на наших серверах будут удалены.
+    Если вы входили через Apple, доступ Приложения к вашему Apple ID тоже будет отозван. Данные на
+    устройстве останутся; чтобы удалить их, удалите Приложение или очистите его данные.</li>
+  <li><strong>Без Приложения:</strong> напишите на
+    <a href="mailto:sup.ahlhadith26@outlook.com?subject=%D0%A3%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82">sup.ahlhadith26@outlook.com</a>
+    с темой «Удалить аккаунт» — с адреса, привязанного к аккаунту, или укажите его. Мы удалим
+    аккаунт и все его данные в течение 30 дней и сообщим вам.</li>
+  <li>Отчёты о сбоях не связаны с аккаунтом и удаляются автоматически через 90 дней.</li>
+</ul>
+<p>Также можно написать нам и узнать, какие данные хранит ваш аккаунт.</p>
 
 <h2>Разрешения</h2>
-<p>Приложение может запрашивать разрешения <code>INTERNET</code> и
-<code>ACCESS_NETWORK_STATE</code>. Они не используются для сбора или передачи
-персональной информации.</p>
-
-<h2>Сторонние сервисы</h2>
-<p>Приложение не использует сторонние сервисы аналитики, рекламы или сбора данных.</p>
+<p>Приложение запрашивает доступ в интернет (<code>INTERNET</code>,
+<code>ACCESS_NETWORK_STATE</code>) — для входа, синхронизации, воспроизведения чтения и загрузки
+изданий мусхафа, — и вибрацию (<code>VIBRATE</code>) для счётчика зикров. Компоненты Google для
+входа объявляют и другие разрешения, например биометрию для системного окна входа; Приложение
+не использует разрешения для сбора данных.</p>
 
 <h2>Конфиденциальность детей</h2>
-<p>Приложение не собирает данные ни от кого, включая детей.</p>
+<p>Приложением можно пользоваться без аккаунта. Для входа нужен аккаунт Google или Apple, и на
+него распространяются их возрастные ограничения. Мы сознательно не собираем персональные данные
+детей младше 13 лет; если вы считаете, что аккаунт создал ребёнок, напишите нам, и мы его
+удалим.</p>
 
 <h2>Изменения политики</h2>
-<p>При изменении политики обновлённая версия будет опубликована на этой странице
-с новой датой «Обновлено».</p>
+<p>При изменении политики обновлённая версия будет опубликована на этой странице с новой датой
+«Обновлено».</p>
 
 <h2>Контакт</h2>
-<p>По вопросам о политике конфиденциальности пишите:
+<p>По вопросам о политике конфиденциальности и ваших данных пишите:
 <a href="mailto:sup.ahlhadith26@outlook.com">sup.ahlhadith26@outlook.com</a></p>
+
+</section>
 
 </body>
 </html>
